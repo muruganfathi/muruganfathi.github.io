@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.muruganfathi.twa",
+      "sha256_cert_fingerprints": [
+        "6D:09:B1:17:33:F1:30:2E:38:A9:AB:85:FF:36:20:E5:A5:FB:5B:64:79:C2:2C:47:59:BB:29:D3:88:F0:C4:8D"
+      ]
+    }
+  }
+]
