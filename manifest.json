@@ -1,0 +1,17 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Car 2 Racing",
+  "orientation": "landscape",
+  "scope": "/",
+  "short_name": "Car2Racing",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "car-2-racing  ",
+  "description": "3D Car Racing Game. Race, collect coins and enjoy!",
+  "categories": [
+    "games"
+  ],
+  "lang": "en"
+}
